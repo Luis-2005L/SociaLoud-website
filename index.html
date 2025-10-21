@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SociaLoud - Marketing & Social Media Solutions</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define Inter font and main background */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c1b33; /* Custom Dark Blue (close to indigo-900) */
+            color: #e5e7eb; /* Light text */
+        }
+        .bg-dark-blue {
+            background-color: #0c1b33;
+        }
+        .text-purple-accent {
+            color: #d8b4fe; /* Purple 300 for accent */
+        }
+        .btn-primary {
+            background-color: #9333ea; /* Purple 600 for buttons */
+            transition: background-color 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #7e22ce; /* Purple 700 on hover */
+        }
+        .logo-text {
+            vertical-align: middle;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body class="bg-dark-blue">
+
+    <!-- Navbar (Sticky Top Simple) -->
+    <nav class="sticky top-0 z-50 bg-dark-blue/95 backdrop-blur-sm shadow-lg p-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <img src="https://assets-c4d.s3.amazonaws.com/image_assets/6e2b95b8-57e3-47a2-b2ac-5256e2c39860/SocialLoud_Logo.png" alt="SociaLoud Logo" class="h-8 w-auto">
+                <span class="text-2xl font-extrabold text-purple-accent logo-text">SociaLoud</span>
+            </a>
+            <div class="space-x-4 hidden md:block">
+                <a href="#services" class="text-sm font-medium hover:text-purple-300 transition-colors">Services</a>
+                <a href="#why-us" class="text-sm font-medium hover:text-purple-300 transition-colors">Why Us</a>
+                <a href="#contact" class="text-sm font-medium btn-primary px-4 py-2 rounded-full shadow-md">Get in Touch</a>
+            </div>
+            <!-- Hamburger Menu for Mobile -->
+            <button id="menu-button" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2 text-center bg-dark-blue/90 p-4 rounded-lg">
+            <a href="#services" class="block py-2 text-sm font-medium hover:text-purple-300 transition-colors">Services</a>
+            <a href="#why-us" class="block py-2 text-sm font-medium hover:text-purple-300 transition-colors">Why Us</a>
+            <a href="#contact" class="block py-2 text-sm font-medium btn-primary rounded-full">Get in Touch</a>
+        </div>
+    </nav>
+
+    <!-- Main Section (Hero) -->
+    <section class="py-24 md:py-32 text-center max-w-7xl mx-auto px-6">
+        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+            Transform Your Online Presence into <span class="text-purple-accent block md:inline-block">Real Results</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto">
+            Your business deserves more than "just posts." We offer strategy, data, creativity, and Hands-On Local Marketing to help your company grow digitally and physically.
+        </p>
+        <a href="#contact" class="btn-primary inline-block text-lg font-bold px-10 py-4 rounded-full shadow-2xl transform hover:scale-105 transition duration-300">
+            Start Growing Today
+        </a>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 md:py-28 bg-indigo-900/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">What We Do Best</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Service 1: Social Media Management -->
+                <div class="p-6 bg-dark-blue rounded-xl shadow-2xl border-t-4 border-purple-300 hover:shadow-purple-500/30 transition duration-300">
+                    <span class="text-4xl text-purple-accent mb-4 block">💡</span>
+                    <h3 class="text-xl font-bold mb-3">Social Media Strategy & Management</h3>
+                    <p class="text-gray-400 text-sm">Editorial calendar creation, cohesive visual identity, and consistent engagement. We turn followers into customers.</p>
+                </div>
+
+                <!-- Service 2: Performance Marketing -->
+                <div class="p-6 bg-dark-blue rounded-xl shadow-2xl border-t-4 border-purple-300 hover:shadow-purple-500/30 transition duration-300">
+                    <span class="text-4xl text-purple-accent mb-4 block">📈</span>
+                    <h3 class="text-xl font-bold mb-3">Paid Traffic (Ads)</h3>
+                    <p class="text-gray-400 text-sm">Optimized campaigns on Google Ads, Meta Ads (Facebook/Instagram), and TikTok. We maximize your ROI (Return on Investment).</p>
+                </div>
+
+                <!-- Service 3: Content Creation -->
+                <div class="p-6 bg-dark-blue rounded-xl shadow-2xl border-t-4 border-purple-300 hover:shadow-purple-500/30 transition duration-300">
+                    <span class="text-4xl text-purple-accent mb-4 block">✍️</span>
+                    <h3 class="text-xl font-bold mb-3">High-Impact Content Creation</h3>
+                    <p class="text-gray-400 text-sm">Production of short videos (Reels/TikTok), blog articles, and graphic design that speaks your audience's language.</p>
+                </div>
+
+                <!-- Service 4: Data Analysis -->
+                <div class="p-6 bg-dark-blue rounded-xl shadow-2xl border-t-4 border-purple-300 hover:shadow-purple-500/30 transition duration-300">
+                    <span class="text-4xl text-purple-accent mb-4 block">📊</span>
+                    <h3 class="text-xl font-bold mb-3">Monitoring & Reporting</h3>
+                    <p class="text-gray-400 text-sm">In-depth data analysis to identify what works. Decision-making based on metrics, not guesswork.</p>
+                </div>
+                
+                <!-- Service 5: Field Marketing (New Addition) -->
+                <div class="p-6 bg-dark-blue rounded-xl shadow-2xl border-t-4 border-purple-300 hover:shadow-purple-500/30 transition duration-300 lg:col-span-2 lg:col-start-2">
+                    <span class="text-4xl text-purple-accent mb-4 block">📍</span>
+                    <h3 class="text-xl font-bold mb-3">Tactical Field Execution & Street Outreach</h3>
+                    <p class="text-gray-400 text-sm">Real-world strategies, flyer distribution, and physical marketing efforts designed to drive local and tangible growth. We get your message directly into the hands of your audience.</p>
+                </div>
+                <!-- Note: The lg:col-span-2 lg:col-start-2 makes the new card span two columns and center it on large screens. -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="py-20 md:py-28 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <span class="text-purple-accent text-lg font-semibold uppercase tracking-widest">Our Promise</span>
+            <h2 class="text-4xl font-bold mt-2">Why Choose Us?</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <!-- Differentiator 1 -->
+            <div class="text-center p-8 bg-indigo-900/60 rounded-xl shadow-xl">
+                <svg class="w-12 h-12 text-purple-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <h3 class="text-xl font-semibold mb-2">ROI Focused</h3>
+                <p class="text-gray-400">Our priority is your return. We focus on sales and sustainable growth, not vanity metrics.</p>
+            </div>
+
+            <!-- Differentiator 2 -->
+            <div class="text-center p-8 bg-indigo-900/60 rounded-xl shadow-xl">
+                <svg class="w-12 h-12 text-purple-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 4v-4z"></path></svg>
+                <h3 class="text-xl font-semibold mb-2">Total Transparency</h3>
+                <p class="text-gray-400">Weekly reports, monthly meetings, and direct access to your account manager. Transparency above all.</p>
+            </div>
+
+            <!-- Differentiator 3 -->
+            <div class="text-center p-8 bg-indigo-900/60 rounded-xl shadow-xl">
+                <svg class="w-12 h-12 text-purple-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                <h3 class="text-xl font-semibold mb-2">Bold Creativity</h3>
+                <p class="text-gray-400">Content that stands out in the feed. We go beyond the obvious to ensure your brand is noticed and remembered.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action (CTA) Section -->
+    <section id="contact" class="py-16 md:py-24 bg-purple-600/20">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-4 text-white">Ready for the Next Level?</h2>
+            <p class="text-xl text-purple-200 mb-8">Schedule a free consultation and discover how we can boost your results in 30 days. Contact us directly below:</p>
+
+            <!-- Contact Buttons -->
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <!-- Email Button (Click to Email) -->
+                <a href="mailto:luishenrique-s-santos@hotmail.com" class="bg-white text-purple-800 inline-flex items-center justify-center text-xl font-bold px-8 py-5 rounded-full shadow-2xl hover:bg-gray-100 transform hover:scale-105 transition duration-300 w-full sm:w-auto">
+                    <!-- Mail Icon (SVG) -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 mr-3"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    Email Us Directly
+                </a>
+                <!-- Instagram Button -->
+                <a href="https://instagram.com/luiss_c5" target="_blank" class="bg-dark-blue border border-white text-white inline-flex items-center justify-center text-xl font-bold px-8 py-5 rounded-full shadow-2xl hover:bg-indigo-900 transform hover:scale-105 transition duration-300 w-full sm:w-auto">
+                    <!-- Instagram Icon (SVG) -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 mr-3"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.5" y1="6.5" y2="6.5"/></svg>
+                    Find Us on Instagram
+                </a>
+            </div>
+            
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-indigo-900/50">
+        <div class="max-w-7xl mx-auto text-center px-6 text-gray-500 text-sm">
+            <p>&copy; 2025 SociaLoud. All rights reserved.</p>
+            <div class="mt-4 space-x-4">
+                <a href="#" class="hover:text-purple-300">Privacy Policy</a>
+                <a href="#" class="hover:text-purple-300">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script for Mobile Menu -->
+    <script>
+        document.getElementById('menu-button').onclick = function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        };
+        document.querySelectorAll('#mobile-menu a').forEach(item => {
+            item.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
